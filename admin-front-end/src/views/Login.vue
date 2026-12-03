@@ -115,7 +115,7 @@ body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  background-image: url(@/assets/loginbg5.png);
+  background-image: url(@/assets/loginbg5.webp);
   background-size: cover;
 }
 
